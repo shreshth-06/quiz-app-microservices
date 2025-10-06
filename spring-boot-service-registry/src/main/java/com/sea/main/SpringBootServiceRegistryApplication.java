@@ -1,0 +1,17 @@
+package com.sea.main;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.netflix.eureka.server.EnableEurekaServer;
+
+@SpringBootApplication
+@EnableEurekaServer
+public class SpringBootServiceRegistryApplication 
+{
+
+	public static void main(String[] args)
+	{
+		SpringApplication.run(SpringBootServiceRegistryApplication.class, args);
+	}
+
+}
